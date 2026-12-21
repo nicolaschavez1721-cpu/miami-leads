@@ -1,13 +1,13 @@
 {
-  "fetched_at": "2026-12-20T13:43:52Z",
+  "fetched_at": "2026-12-21T17:20:24Z",
   "source": "Miami-Dade Clerk of Courts Official Records + Property Appraiser parcel roll",
   "date_range": {
-    "from": "2026-12-13",
-    "to": "2026-12-20"
+    "from": "2026-12-14",
+    "to": "2026-12-21"
   },
-  "total": 2176,
-  "with_address": 1090,
-  "with_mail": 1160,
+  "total": 2177,
+  "with_address": 1091,
+  "with_mail": 1161,
   "records": [
     {
       "doc_num": "2026 R 854583",
@@ -39946,6 +39946,35 @@
       "portal_type": "NOTICE OF COMMENCEMENT - NCO",
       "owner_first": "",
       "owner_last": ""
+    },
+    {
+      "doc_num": "2026 R 861092",
+      "doc_type": "NOC",
+      "filed": "2026-12-21",
+      "cat": "notice",
+      "cat_label": "Notice",
+      "owner": "DISHI AVI",
+      "grantee": "",
+      "amount": null,
+      "legal": "1 NE 7THSTREET MIAMI FL",
+      "prop_address": "17875 COLLINS AVE 4201 #4201",
+      "prop_city": "Sunny Isles Beach",
+      "prop_state": "FL",
+      "prop_zip": "33160",
+      "mail_address": "571 WEST 183 ST",
+      "mail_city": "New York",
+      "mail_state": "NY",
+      "mail_zip": "10033",
+      "clerk_url": "https://onlineservices.miamidadeclerk.gov/officialrecords/DocumentDetail.aspx?qs=R6f7VWlVcFWTPYKsmyQokgaqxSaRiucdg3ciVrwcmdm/8RYLkARDd6ERezQdrekDrxE%2B%2BtFCrHwzS1gFNcTEQKetuALBfE8GZ%2BTaHFhZRzQ%3D",
+      "flags": [
+        "New this week"
+      ],
+      "score": 50,
+      "folio": "3122110710390",
+      "match": "owner",
+      "portal_type": "NOTICE OF COMMENCEMENT - NCO",
+      "owner_first": "AVI",
+      "owner_last": "DISHI"
     },
     {
       "doc_num": "2026 R 857773",
