@@ -1,9 +1,9 @@
 {
-  "fetched_at": "2027-01-01T16:16:39Z",
+  "fetched_at": "2027-01-02T14:56:31Z",
   "source": "Miami-Dade Clerk of Courts Official Records + Property Appraiser parcel roll",
   "date_range": {
-    "from": "2026-12-25",
-    "to": "2027-01-01"
+    "from": "2026-12-26",
+    "to": "2027-01-02"
   },
   "total": 984,
   "with_address": 488,
